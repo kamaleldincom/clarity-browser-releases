@@ -1,7 +1,12 @@
 # Clarity Browser releases
 
-Built macOS releases of Clarity, a privacy-first browser. This repository holds
-only release files and notes; it contains no source code.
+Built macOS releases of [Clarity Browser](https://clarityax.com/products/clarity-browser),
+a private browser for Mac where you and your AI agent work side by side. This
+repository holds only release files and notes; it contains no source code.
+
+**Website:** [clarityax.com/products/clarity-browser](https://clarityax.com/products/clarity-browser) ·
+**Docs:** [clarityax.com/docs/browser](https://clarityax.com/docs/browser/) ·
+**Made by** [Clarity](https://clarityax.com), an AI & agentic product studio.
 
 **Install:** download the `.dmg` from the [latest release](../../releases/latest),
 drag Clarity to Applications, then open it. Because Clarity is not notarized by
